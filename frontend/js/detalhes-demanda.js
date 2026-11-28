@@ -176,8 +176,14 @@ window.addEventListener("DOMContentLoaded", function () {
         // não estiver Concluída nem Cancelada.
         var podeGerenciar = usuario.perfil !== "Membro da Equipe";
         var emAberto = demanda.status !== "Concluída" && demanda.status !== "Cancelada";
-        botaoEditar.hidden = !(podeGerenciar && emAberto);
-        botaoCancelar.hidden = !(podeGerenciar && emAberto);
+        // O "hidden" sozinho não basta: o CSS define o display desses botões e essa
+        // regra vence o "display: none" padrão do "hidden". O style.display escrito
+        // direto no elemento vence as regras do arquivo .css.
+        var mostrar = podeGerenciar && emAberto;
+        botaoEditar.hidden = !mostrar;
+        botaoCancelar.hidden = !mostrar;
+        botaoEditar.style.display = mostrar ? "" : "none";
+        botaoCancelar.style.display = mostrar ? "" : "none";
     }
 
     function mostrarComentarios(comentarios) {
