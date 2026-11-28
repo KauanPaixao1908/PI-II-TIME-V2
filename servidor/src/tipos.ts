@@ -1,7 +1,7 @@
 // Autor: Bruno Mareto
 // Tipos de dados do Sistema de Acompanhamento de Demandas, definidos conforme
 // o Documento de Visão do PI2. Utilizados pelas rotas da API e pelos dados
-// de teste em src/data.
+// de teste em banco/dados_teste.sql.
 
 // Tipos de demanda (Documento de Visão, 2.2.1).
 export type TipoDemanda = 'Tarefa' | 'Defeito' | 'Melhoria' | 'Documentação';
