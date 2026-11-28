@@ -1,4 +1,4 @@
-# PI_II_TIME_V2
+# PI-II-TIME-V2
 Grupo 5 - Sala 3
 
 ## Descrição do projeto
@@ -40,7 +40,7 @@ Bibliotecas do servidor (instaladas pelo `npm install`):
 ## Estrutura do projeto
 
 ```
-PI_II_TIME_V2/
+PI-II-TIME-V2/
 ├── banco/
 │   ├── Banco_PI_II.sql      Criação do banco, das tabelas e dos projetos
 │   └── dados_teste.sql      Carga de dados de teste (usuários, demandas, histórico)
@@ -79,8 +79,8 @@ PI_II_TIME_V2/
 A versão final está na branch `main`, que é a branch padrão do repositório:
 
 ```
-git clone https://github.com/KauanPaixao1908/PI_II_TIME_V2.git
-cd PI_II_TIME_V2
+git clone https://github.com/KauanPaixao1908/PI-II-TIME-V2.git
+cd PI-II-TIME-V2
 ```
 Ou
 ```
